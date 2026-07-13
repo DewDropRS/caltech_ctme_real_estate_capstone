@@ -1,6 +1,6 @@
-# U.S. Mortgage Market Opportunity Analysis
-## Real Estate Capstone — Mortgage Cost Prediction
-*Caltech Center for Technology & Management Education — Data Science Bootcamp*
+# Real Estate Capstone — Mortgage Cost Prediction
+## U.S. Mortgage Market Opportunity Analysis
+*Caltech Center for Technology & Management Education (CTME) — Data Science Bootcamp*
 
 ## Project Overview
 
@@ -294,3 +294,4 @@ Caltech Center for Technology & Management Education — Data Science Bootcamp
 
 Dataset provided by Golden Oak Research Group (goldenoakresearch.com), 
 aggregated from U.S. Census Bureau American Community Survey data.
+
